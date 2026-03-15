@@ -1,0 +1,16 @@
+{
+  "policy_version": "v1",
+  "xp_per_rupee": 1,
+  "max_xp_per_txn": 500,
+  "persona_multiplier": {
+    "NEW": 1.5,
+    "RETURNING": 1.2,
+    "POWER": 1.0
+  },
+  "daily_cac_cap": 100,
+  "reward_weights": {
+    "XP": 0.6,
+    "CHECKOUT": 0.3,
+    "GOLD": 0.1
+  }
+}
